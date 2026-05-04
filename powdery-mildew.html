@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmEd - Powdery Mildew Treatment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">🌱 FarmEd</a>
+                <div class="nav-links desktop-nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="crops.html" class="nav-link">Crop Guide</a>
+                    <a href="diseases.html" class="nav-link">Diseases</a>
+                    <a href="tips.html" class="nav-link">Farming Tips</a>
+                    <a href="login.html" class="nav-link btn-login" id="authBtn">Login</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" type="button"><span class="menu-icon">☰</span></button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="crops.html" class="mobile-nav-link">Crop Guide</a>
+            <a href="diseases.html" class="mobile-nav-link">Diseases</a>
+            <a href="tips.html" class="mobile-nav-link">Farming Tips</a>
+            <a href="login.html" class="mobile-nav-link" id="mobileAuthBtn">Login</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <a href="diseases.html" class="back-link">← Back to Diseases</a>
+            <div class="crop-header">
+                <div class="crop-hero" style="background: linear-gradient(135deg, #dbeafe 0%, #f3f4f6 100%);">
+                    <div class="crop-icon">☁️</div>
+                    <h1 class="crop-title">Powdery Mildew Treatment Guide</h1>
+                    <p class="crop-description">Control plan for powdery mildew in wheat and similar crops.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Symptoms</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>White powder-like fungal growth on leaf surfaces.</li>
+                    <li>Yellowing, curling, and premature drying of leaves.</li>
+                    <li>Reduced photosynthesis and grain filling.</li>
+                </ul>
+            </div>
+
+            <div class="grid grid-cols-2 mb-4">
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Immediate Actions</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Remove severely affected plant parts where feasible.</li>
+                        <li>Reduce dense canopy through balanced nitrogen use.</li>
+                        <li>Improve airflow and avoid prolonged leaf humidity.</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Treatment Plan</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Apply sulfur or recommended systemic fungicide early.</li>
+                        <li>Repeat spray according to label interval if disease persists.</li>
+                        <li>Rotate chemistry groups to delay resistance.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h2 class="section-title">Prevention for Next Season</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Choose tolerant varieties and certified seed.</li>
+                    <li>Maintain proper plant spacing and balanced fertilization.</li>
+                    <li>Scout crop weekly during cool, humid periods.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer"><div class="footer-container"><div class="footer-bottom"><p>&copy; 2026 FarmEd. All rights reserved.</p></div></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

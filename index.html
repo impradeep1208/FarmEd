@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmEd - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">🌱 FarmEd</a>
+                <div class="nav-links desktop-nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="crops.html" class="nav-link">Crop Guide</a>
+                    <a href="diseases.html" class="nav-link">Diseases</a>
+                    <a href="tips.html" class="nav-link">Farming Tips</a>
+                    <a href="login.html" class="nav-link btn-login" id="authBtn">Login</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" type="button">
+                    <span class="menu-icon">☰</span>
+                </button>
+            </div>
+            <div class="search-container desktop-search">
+                <form class="search-form">
+                    <input type="text" placeholder="Search crops like Rice, Tomato, Wheat..." class="search-input">
+                    <button type="submit" class="search-btn">🔍</button>
+                </form>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <form class="search-form mobile-search-form">
+                <input type="text" placeholder="Search crops..." class="search-input">
+                <button type="submit" class="search-btn">🔍</button>
+            </form>
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="crops.html" class="mobile-nav-link">Crop Guide</a>
+            <a href="diseases.html" class="mobile-nav-link">Diseases</a>
+            <a href="tips.html" class="mobile-nav-link">Farming Tips</a>
+            <a href="login.html" class="mobile-nav-link" id="mobileAuthBtn">Login</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="hero">
+                <h1>🚜 Learn Modern Farming with FarmEd</h1>
+                <p>Your complete digital guide to sustainable agriculture</p>
+                <div class="hero-search">
+                    <form class="search-form">
+                        <input type="text" placeholder="Search crops (Rice, Tomato, Maize...)" class="search-input">
+                        <button type="submit" class="search-btn">🔍</button>
+                    </form>
+                </div>
+            </div>
+
+            <h2 class="section-title">Featured Crops</h2>
+            <div class="grid grid-cols-3">
+                <article class="card" data-href="rice.html">
+                    <div class="card-icon">🌾</div>
+                    <div class="card-content">
+                        <h3 class="card-title">Rice</h3>
+                        <p class="card-text">Learn to grow rice with modern techniques.</p>
+                        <button class="btn" type="button" data-href="rice.html">View Guide</button>
+                    </div>
+                </article>
+                <article class="card" data-href="tomato.html">
+                    <div class="card-icon">🍅</div>
+                    <div class="card-content">
+                        <h3 class="card-title">Tomato</h3>
+                        <p class="card-text">Master tomato cultivation and care.</p>
+                        <button class="btn" type="button" data-href="tomato.html">View Guide</button>
+                    </div>
+                </article>
+                <article class="card" data-href="wheat.html">
+                    <div class="card-icon">🌾</div>
+                    <div class="card-content">
+                        <h3 class="card-title">Wheat</h3>
+                        <p class="card-text">Complete guide to wheat farming.</p>
+                        <button class="btn" type="button" data-href="wheat.html">View Guide</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="mb-8"></div>
+
+            <h2 class="section-title">Why Farmers Use FarmEd</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Plan Better</h3>
+                    <p class="step-text">Choose crops based on season, soil, and water availability.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Prevent Losses</h3>
+                    <p class="step-text">Identify common disease symptoms before they spread.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Improve Yields</h3>
+                    <p class="step-text">Follow proven fertilizer, irrigation, and monitoring routines.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="footer-title">🌱 FarmEd</h3>
+                    <p class="footer-text">Your digital farming guide for modern agriculture education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="crops.html">Crop Guide</a></li>
+                        <li><a href="diseases.html">Disease Library</a></li>
+                        <li><a href="tips.html">Farming Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About FarmEd</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Connect</h4>
+                    <div class="social-links">
+                        <a href="contact.html">📘 Facebook</a>
+                        <a href="contact.html">📷 Instagram</a>
+                        <a href="contact.html">🐦 Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FarmEd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

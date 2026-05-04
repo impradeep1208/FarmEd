@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmEd - Rice Complete Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">🌱 FarmEd</a>
+                <div class="nav-links desktop-nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="crops.html" class="nav-link">Crop Guide</a>
+                    <a href="diseases.html" class="nav-link">Diseases</a>
+                    <a href="tips.html" class="nav-link">Farming Tips</a>
+                    <a href="login.html" class="nav-link btn-login" id="authBtn">Login</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" type="button"><span class="menu-icon">☰</span></button>
+            </div>
+            <div class="search-container desktop-search">
+                <form class="search-form">
+                    <input type="text" placeholder="Search crops..." class="search-input">
+                    <button type="submit" class="search-btn">🔍</button>
+                </form>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <form class="search-form mobile-search-form">
+                <input type="text" placeholder="Search crops..." class="search-input">
+                <button type="submit" class="search-btn">🔍</button>
+            </form>
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="crops.html" class="mobile-nav-link">Crop Guide</a>
+            <a href="diseases.html" class="mobile-nav-link">Diseases</a>
+            <a href="tips.html" class="mobile-nav-link">Farming Tips</a>
+            <a href="login.html" class="mobile-nav-link" id="mobileAuthBtn">Login</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <a href="crops.html" class="back-link">← Back to Crop Guide</a>
+
+            <div class="crop-header">
+                <div class="crop-hero" style="background-color: #fef3c7;">
+                    <div class="crop-icon">🌾</div>
+                    <h1 class="crop-title">Rice Complete Guide</h1>
+                    <p class="crop-description">Everything about rice cultivation from nursery to harvest.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Climate and Soil Requirements</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Temperature range: 20C to 35C is ideal for most varieties.</li>
+                    <li>Soil type: Clay loam to loam with good water-holding capacity.</li>
+                    <li>Soil pH: 5.5 to 7.0 for better nutrient availability.</li>
+                    <li>Sunlight: Full sun is required for healthy tillering and grain filling.</li>
+                </ul>
+            </div>
+
+            <div class="grid grid-cols-2 mb-4">
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Soil Preparation</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Plow the field 2 to 3 times and level the land for uniform water depth.</li>
+                        <li>Apply 5 to 8 tons/acre of well-rotted FYM or compost before final puddling.</li>
+                        <li>In transplanted rice, prepare nursery separately and puddle the main field.</li>
+                        <li>Create field bunds to reduce water loss and improve irrigation control.</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Irrigation Schedule</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Maintain 2 to 3 cm water during first 7 to 10 days after transplanting.</li>
+                        <li>Increase to 3 to 5 cm during active tillering and panicle initiation.</li>
+                        <li>Use alternate wetting and drying where water is limited.</li>
+                        <li>Drain field and stop irrigation 7 to 10 days before harvest.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Nutrient Management</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Apply phosphorus and potash as basal dose based on soil test.</li>
+                    <li>Split nitrogen into 3 applications: basal, tillering, and panicle initiation.</li>
+                    <li>Use zinc sulfate in zinc-deficient soils to prevent stunted growth.</li>
+                    <li>Avoid overuse of nitrogen to reduce lodging and pest pressure.</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Common Pests and Diseases</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Stem borer: dead heart in vegetative stage and white ear in reproductive stage.</li>
+                    <li>Leaf blast: spindle-shaped lesions; use resistant varieties and timely fungicide spray.</li>
+                    <li>Brown plant hopper: maintain proper spacing and avoid excess nitrogen.</li>
+                    <li>Regular scouting every 5 to 7 days helps early intervention.</li>
+                </ul>
+            </div>
+
+            <div style="background-color: #f0fdf4; border: 2px solid #dcfce7; border-radius: 1rem; padding: 1.5rem;">
+                <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.75rem;">🌾 Harvesting and Post-Harvest</h3>
+                <p style="color: #374151; line-height: 1.8;">Harvest rice when 80 to 85 percent grains in the panicle are mature and golden yellow. Dry grains to safe moisture level before storage to prevent fungal loss and maintain grain quality.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="footer-title">🌱 FarmEd</h3>
+                    <p class="footer-text">Practical crop learning for better farm decisions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="crops.html">Crop Guide</a></li>
+                        <li><a href="diseases.html">Disease Library</a></li>
+                        <li><a href="tips.html">Farming Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About FarmEd</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 FarmEd. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

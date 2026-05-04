@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmEd - Early Blight Treatment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">🌱 FarmEd</a>
+                <div class="nav-links desktop-nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="crops.html" class="nav-link">Crop Guide</a>
+                    <a href="diseases.html" class="nav-link">Diseases</a>
+                    <a href="tips.html" class="nav-link">Farming Tips</a>
+                    <a href="login.html" class="nav-link btn-login" id="authBtn">Login</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" type="button"><span class="menu-icon">☰</span></button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="crops.html" class="mobile-nav-link">Crop Guide</a>
+            <a href="diseases.html" class="mobile-nav-link">Diseases</a>
+            <a href="tips.html" class="mobile-nav-link">Farming Tips</a>
+            <a href="login.html" class="mobile-nav-link" id="mobileAuthBtn">Login</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <a href="diseases.html" class="back-link">← Back to Diseases</a>
+            <div class="crop-header">
+                <div class="crop-hero" style="background: linear-gradient(135deg, #fee2e2 0%, #fef3c7 100%);">
+                    <div class="crop-icon">🍅</div>
+                    <h1 class="crop-title">Early Blight Treatment Guide</h1>
+                    <p class="crop-description">Management strategy for tomato early blight.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Symptoms</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Brown spots with concentric rings on older leaves.</li>
+                    <li>Yellow halo around lesions and leaf drop.</li>
+                    <li>Fruit shoulder spots in severe stage.</li>
+                </ul>
+            </div>
+
+            <div class="grid grid-cols-2 mb-4">
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Immediate Actions</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Prune infected lower leaves and remove debris.</li>
+                        <li>Improve air circulation by proper staking.</li>
+                        <li>Avoid overhead irrigation in evening hours.</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Treatment Plan</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Spray recommended fungicide alternately to avoid resistance.</li>
+                        <li>Maintain 7 day interval in high humidity weather.</li>
+                        <li>Ensure full canopy coverage while spraying.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h2 class="section-title">Prevention for Next Season</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Use healthy seedlings and resistant hybrids.</li>
+                    <li>Follow 2-3 year crop rotation with non-solanaceous crops.</li>
+                    <li>Apply mulching to reduce soil splash infection.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer"><div class="footer-container"><div class="footer-bottom"><p>&copy; 2026 FarmEd. All rights reserved.</p></div></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

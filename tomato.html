@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmEd - Tomato Complete Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">🌱 FarmEd</a>
+                <div class="nav-links desktop-nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="crops.html" class="nav-link">Crop Guide</a>
+                    <a href="diseases.html" class="nav-link">Diseases</a>
+                    <a href="tips.html" class="nav-link">Farming Tips</a>
+                    <a href="login.html" class="nav-link btn-login" id="authBtn">Login</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" type="button"><span class="menu-icon">☰</span></button>
+            </div>
+            <div class="search-container desktop-search">
+                <form class="search-form">
+                    <input type="text" placeholder="Search crops..." class="search-input">
+                    <button type="submit" class="search-btn">🔍</button>
+                </form>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <form class="search-form mobile-search-form">
+                <input type="text" placeholder="Search crops..." class="search-input">
+                <button type="submit" class="search-btn">🔍</button>
+            </form>
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="crops.html" class="mobile-nav-link">Crop Guide</a>
+            <a href="diseases.html" class="mobile-nav-link">Diseases</a>
+            <a href="tips.html" class="mobile-nav-link">Farming Tips</a>
+            <a href="login.html" class="mobile-nav-link" id="mobileAuthBtn">Login</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <a href="crops.html" class="back-link">← Back to Crop Guide</a>
+
+            <div class="crop-header">
+                <div class="crop-hero" style="background-color: #fee2e2;">
+                    <div class="crop-icon">🍅</div>
+                    <h1 class="crop-title">Tomato Complete Guide</h1>
+                    <p class="crop-description">Complete tomato cultivation guide from nursery to market.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Climate and Soil Requirements</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Ideal temperature: 18C to 30C for good flowering and fruit set.</li>
+                    <li>Soil type: Well-drained loam or sandy loam rich in organic matter.</li>
+                    <li>Soil pH: 6.0 to 7.0 for optimum nutrient availability.</li>
+                    <li>Avoid waterlogging-prone fields to reduce root diseases.</li>
+                </ul>
+            </div>
+
+            <div class="grid grid-cols-2 mb-4">
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Soil Preparation</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Deep plow once and harrow 2 times to make fine tilth.</li>
+                        <li>Prepare raised beds for better drainage and aeration.</li>
+                        <li>Add 8 to 10 tons/acre of FYM or compost during final land prep.</li>
+                        <li>Apply basal phosphorus and potash before transplanting.</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h2 class="section-title">Irrigation Schedule</h2>
+                    <ul style="color: #4b5563; line-height: 2;">
+                        <li>Irrigate right after transplanting for proper root establishment.</li>
+                        <li>Then irrigate every 5 to 7 days depending on soil moisture.</li>
+                        <li>Increase frequency during flowering and fruit development.</li>
+                        <li>Use drip irrigation to reduce foliar disease pressure.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Nutrient Management</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Split nitrogen into multiple doses at vegetative and flowering stages.</li>
+                    <li>Use calcium and boron foliar sprays to reduce blossom-end rot.</li>
+                    <li>Apply micronutrients based on leaf deficiency symptoms.</li>
+                    <li>Mulch with organic material or plastic to conserve moisture.</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-4">
+                <h2 class="section-title">Common Pests and Diseases</h2>
+                <ul style="color: #4b5563; line-height: 2;">
+                    <li>Early blight and late blight are common in humid weather.</li>
+                    <li>Fruit borer and whitefly require regular scouting and threshold-based control.</li>
+                    <li>Maintain field sanitation and remove infected leaves early.</li>
+                    <li>Use crop rotation to reduce soil-borne disease buildup.</li>
+                </ul>
+            </div>
+
+            <div style="background-color: #f0fdf4; border: 2px solid #dcfce7; border-radius: 1rem; padding: 1.5rem;">
+                <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.75rem;">🍅 Harvest and Marketing</h3>
+                <p style="color: #374151; line-height: 1.8;">Harvest fruits at breaker or mature-red stage depending on transport distance. Grade by size and quality to improve market price and reduce post-harvest loss.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="footer-title">🌱 FarmEd</h3>
+                    <p class="footer-text">Practical crop learning for better farm decisions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="crops.html">Crop Guide</a></li>
+                        <li><a href="diseases.html">Disease Library</a></li>
+                        <li><a href="tips.html">Farming Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About FarmEd</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 FarmEd. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmEd - Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">🌱 FarmEd</a>
+                <div class="nav-links desktop-nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="crops.html" class="nav-link">Crop Guide</a>
+                    <a href="diseases.html" class="nav-link">Diseases</a>
+                    <a href="tips.html" class="nav-link">Farming Tips</a>
+                    <a href="profile.html" class="nav-link btn-login" id="authBtn">Profile</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" type="button"><span class="menu-icon">☰</span></button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="crops.html" class="mobile-nav-link">Crop Guide</a>
+            <a href="diseases.html" class="mobile-nav-link">Diseases</a>
+            <a href="tips.html" class="mobile-nav-link">Farming Tips</a>
+            <a href="profile.html" class="mobile-nav-link" id="mobileAuthBtn">Profile</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container profile-container">
+            <div class="profile-header">
+                <div class="profile-avatar">👨‍🌾</div>
+                <h1 class="profile-name">Farmer John</h1>
+                <p class="profile-email">farmer@example.com</p>
+                <button class="btn btn-logout" id="logoutBtn" type="button">Logout</button>
+            </div>
+
+            <h2 class="section-title">Saved Crops</h2>
+            <div class="grid grid-cols-3 mb-8">
+                <article class="card" data-href="rice.html">
+                    <div class="card-icon">🌾</div>
+                    <div class="card-content">
+                        <h3 class="card-title">Rice</h3>
+                        <button class="btn" type="button" data-href="rice.html">View Guide</button>
+                    </div>
+                </article>
+                <article class="card" data-href="tomato.html">
+                    <div class="card-icon">🍅</div>
+                    <div class="card-content">
+                        <h3 class="card-title">Tomato</h3>
+                        <button class="btn" type="button" data-href="tomato.html">View Guide</button>
+                    </div>
+                </article>
+                <article class="card" data-href="wheat.html">
+                    <div class="card-icon">🌾</div>
+                    <div class="card-content">
+                        <h3 class="card-title">Wheat</h3>
+                        <button class="btn" type="button" data-href="wheat.html">View Guide</button>
+                    </div>
+                </article>
+            </div>
+
+            <h2 class="section-title">Learning Progress</h2>
+            <div class="grid grid-cols-3 mb-8">
+                <div class="step-card">
+                    <div class="step-icon">✅</div>
+                    <h3 class="step-title">Guides Completed</h3>
+                    <p class="step-text">12 crop and disease guides completed this month.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">📌</div>
+                    <h3 class="step-title">Saved Topics</h3>
+                    <p class="step-text">8 topics bookmarked for seasonal planning.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">📈</div>
+                    <h3 class="step-title">Next Goal</h3>
+                    <p class="step-text">Complete drip irrigation and IPM modules this week.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                <h2 class="section-title">Recommended Next Steps</h2>
+                <p class="card-text">Review "Disease Identification" before flowering stage and set up a weekly scouting schedule to reduce treatment costs.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="footer-title">🌱 FarmEd</h3>
+                    <p class="footer-text">Your personalized hub for smarter farming decisions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="crops.html">Crop Guide</a></li>
+                        <li><a href="diseases.html">Disease Library</a></li>
+                        <li><a href="tips.html">Farming Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">About</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About FarmEd</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 FarmEd. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
